@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | My Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <header class="header">
+      <p class="tag">YOUR PERSONAL WORKSPACE</p>
+      <h1>Task<span>Flow.</span></h1>
+      <p class="subtitle">Small steps. Big progress.</p>
+    </header>
+
+    <section class="task-input">
+      <input
+        type="text"
+        id="title"
+        placeholder="What needs to be done?"
+        aria-label="New task title"
+      >
+      <button id="add-btn">+ Add Task</button>
+    </section>
+
+    <section class="filters">
+      <button class="filter active" data-status="all">All</button>
+      <button class="filter" data-status="todo">To Do</button>
+      <button class="filter" data-status="in-progress">In Progress</button>
+      <button class="filter" data-status="done">Done</button>
+    </section>
+
+    <section class="task-section">
+      <div class="section-heading">
+        <h2>My Tasks</h2>
+        <span id="task-count">0 tasks</span>
+      </div>
+
+      <ul id="task-list">
+        <!-- Tasks will appear here -->
+      </ul>
+
+      <p id="empty-message">No tasks here yet. Add one to get started!</p>
+    </section>
+
+    <footer>
+      Built with TypeScript · Stay consistent ✨
+    </footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
